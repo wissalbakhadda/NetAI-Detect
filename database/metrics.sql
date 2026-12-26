@@ -1,4 +1,3 @@
-
 CREATE TABLE metrics (
     metric_id BIGSERIAL PRIMARY KEY,
 
