@@ -1,4 +1,3 @@
-
 CREATE TABLE incidents (
     incident_id BIGSERIAL PRIMARY KEY,
 
